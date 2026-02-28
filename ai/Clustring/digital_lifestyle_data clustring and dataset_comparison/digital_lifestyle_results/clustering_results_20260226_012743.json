@@ -1,0 +1,218 @@
+{
+  "original_features": {
+    "kmeans": {
+      "kmeans_k2_k-means++": {
+        "algorithm": "K-Means",
+        "n_clusters": 2,
+        "init": "k-means++",
+        "silhouette_score": 0.17643829014795753,
+        "davies_bouldin_score": 1.8776801021210636,
+        "calinski_harabasz_score": 743.9892051683044
+      },
+      "kmeans_k2_random": {
+        "algorithm": "K-Means",
+        "n_clusters": 2,
+        "init": "random",
+        "silhouette_score": 0.17643829014795753,
+        "davies_bouldin_score": 1.8776801021210636,
+        "calinski_harabasz_score": 743.9892051683044
+      },
+      "kmeans_k3_k-means++": {
+        "algorithm": "K-Means",
+        "n_clusters": 3,
+        "init": "k-means++",
+        "silhouette_score": 0.15450441208975937,
+        "davies_bouldin_score": 2.129845905937222,
+        "calinski_harabasz_score": 575.7746869687937
+      },
+      "kmeans_k3_random": {
+        "algorithm": "K-Means",
+        "n_clusters": 3,
+        "init": "random",
+        "silhouette_score": 0.1586675234151496,
+        "davies_bouldin_score": 2.099774807687197,
+        "calinski_harabasz_score": 575.7310616152441
+      }
+    },
+    "hierarchical": {
+      "hierarchical_ward": {
+        "algorithm": "Hierarchical",
+        "n_clusters": 2,
+        "linkage": "ward",
+        "silhouette_score": 0.1452838435841689,
+        "davies_bouldin_score": 2.2259107085239145,
+        "calinski_harabasz_score": 169.9950049615032,
+        "sample_size": 1000
+      },
+      "hierarchical_complete": {
+        "algorithm": "Hierarchical",
+        "n_clusters": 2,
+        "linkage": "complete",
+        "silhouette_score": 0.4853929755863008,
+        "davies_bouldin_score": 0.8197959335818154,
+        "calinski_harabasz_score": 34.08186538262649,
+        "sample_size": 1000
+      },
+      "hierarchical_average": {
+        "algorithm": "Hierarchical",
+        "n_clusters": 2,
+        "linkage": "average",
+        "silhouette_score": 0.6630054916785506,
+        "davies_bouldin_score": 0.24076901122703234,
+        "calinski_harabasz_score": 16.028466222917434,
+        "sample_size": 1000
+      }
+    },
+    "dbscan": {},
+    "gmm": {
+      "gmm_full_2": {
+        "algorithm": "GMM",
+        "n_clusters": 2,
+        "covariance_type": "full",
+        "silhouette_score": 0.12925884075281724,
+        "davies_bouldin_score": 2.330023882288375,
+        "calinski_harabasz_score": 551.0422829691374,
+        "aic": 43957.53268191102,
+        "bic": 49680.65413381762
+      },
+      "gmm_diag_2": {
+        "algorithm": "GMM",
+        "n_clusters": 2,
+        "covariance_type": "diag",
+        "silhouette_score": 0.16046702803663013,
+        "davies_bouldin_score": 1.9930712940229034,
+        "calinski_harabasz_score": 728.99592966812,
+        "aic": 198065.49001859064,
+        "bic": 198786.2706535455
+      },
+      "gmm_full_3": {
+        "algorithm": "GMM",
+        "n_clusters": 3,
+        "covariance_type": "full",
+        "silhouette_score": 0.09287687027232487,
+        "davies_bouldin_score": 2.9623929651128957,
+        "calinski_harabasz_score": 439.70684535282504,
+        "aic": 21212.73158908979,
+        "bic": 29800.494026073433
+      },
+      "gmm_diag_3": {
+        "algorithm": "GMM",
+        "n_clusters": 3,
+        "covariance_type": "diag",
+        "silhouette_score": 0.10314187783145798,
+        "davies_bouldin_score": 2.5196813269833505,
+        "calinski_harabasz_score": 545.1231739223705,
+        "aic": 186548.86706739856,
+        "bic": 187633.11827895461
+      }
+    }
+  },
+  "pca_features": {
+    "kmeans": {
+      "kmeans_k2_k-means++": {
+        "algorithm": "K-Means",
+        "n_clusters": 2,
+        "init": "k-means++",
+        "silhouette_score": 0.1814396756115633,
+        "davies_bouldin_score": 1.8254297655542375,
+        "calinski_harabasz_score": 782.9191966077652
+      },
+      "kmeans_k2_random": {
+        "algorithm": "K-Means",
+        "n_clusters": 2,
+        "init": "random",
+        "silhouette_score": 0.18133821177661022,
+        "davies_bouldin_score": 1.8259119680244003,
+        "calinski_harabasz_score": 782.9207653287198
+      },
+      "kmeans_k3_k-means++": {
+        "algorithm": "K-Means",
+        "n_clusters": 3,
+        "init": "k-means++",
+        "silhouette_score": 0.1599531549448881,
+        "davies_bouldin_score": 2.074013808728901,
+        "calinski_harabasz_score": 608.8193576732617
+      },
+      "kmeans_k3_random": {
+        "algorithm": "K-Means",
+        "n_clusters": 3,
+        "init": "random",
+        "silhouette_score": 0.16438161294205073,
+        "davies_bouldin_score": 2.0397920603000257,
+        "calinski_harabasz_score": 608.8006514499019
+      }
+    },
+    "hierarchical": {
+      "hierarchical_ward": {
+        "algorithm": "Hierarchical",
+        "n_clusters": 2,
+        "linkage": "ward",
+        "silhouette_score": 0.19524859914835815,
+        "davies_bouldin_score": 1.6339192006480674,
+        "calinski_harabasz_score": 193.62641492107636,
+        "sample_size": 1000
+      },
+      "hierarchical_complete": {
+        "algorithm": "Hierarchical",
+        "n_clusters": 2,
+        "linkage": "complete",
+        "silhouette_score": 0.26390408711406577,
+        "davies_bouldin_score": 1.7627973565001274,
+        "calinski_harabasz_score": 36.01052409851071,
+        "sample_size": 1000
+      },
+      "hierarchical_average": {
+        "algorithm": "Hierarchical",
+        "n_clusters": 2,
+        "linkage": "average",
+        "silhouette_score": 0.5278459615800498,
+        "davies_bouldin_score": 0.34311636890111114,
+        "calinski_harabasz_score": 7.848077412846484,
+        "sample_size": 1000
+      }
+    },
+    "dbscan": {},
+    "gmm": {
+      "gmm_full_2": {
+        "algorithm": "GMM",
+        "n_clusters": 2,
+        "covariance_type": "full",
+        "silhouette_score": 0.13297278737717705,
+        "davies_bouldin_score": 2.2991142761259313,
+        "calinski_harabasz_score": 581.2456086646289,
+        "aic": 141775.43862111805,
+        "bic": 144110.27503691203
+      },
+      "gmm_diag_2": {
+        "algorithm": "GMM",
+        "n_clusters": 2,
+        "covariance_type": "diag",
+        "silhouette_score": 0.18704134182916227,
+        "davies_bouldin_score": 1.867815779302616,
+        "calinski_harabasz_score": 623.4445425004141,
+        "aic": 148392.2859847083,
+        "bic": 148842.00381677414
+      },
+      "gmm_full_3": {
+        "algorithm": "GMM",
+        "n_clusters": 3,
+        "covariance_type": "full",
+        "silhouette_score": 0.1296663807855695,
+        "davies_bouldin_score": 2.269767554796353,
+        "calinski_harabasz_score": 523.0525867745821,
+        "aic": 138845.9788455402,
+        "bic": 142351.3137283549
+      },
+      "gmm_diag_3": {
+        "algorithm": "GMM",
+        "n_clusters": 3,
+        "covariance_type": "diag",
+        "silhouette_score": 0.18012515893137107,
+        "davies_bouldin_score": 2.0953552395393857,
+        "calinski_harabasz_score": 469.62870861238963,
+        "aic": 145467.78381183773,
+        "bic": 146145.44081906026
+      }
+    }
+  }
+}

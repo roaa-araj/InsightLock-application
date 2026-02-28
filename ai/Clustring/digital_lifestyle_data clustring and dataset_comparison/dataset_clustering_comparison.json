@@ -1,0 +1,53 @@
+{
+  "comparison_timestamp": "2026-02-14 10:22:39",
+  "datasets_compared": [
+    "StudentLife",
+    "Digital Lifestyle Benchmark"
+  ],
+  "results": {
+    "studentlife": {
+      "dataset": {
+        "name": "StudentLife Dataset",
+        "samples": 2870,
+        "features": 29,
+        "data_type": "Behavioral smartphone usage data"
+      },
+      "best_performance": {
+        "name": "Enhanced Standard",
+        "silhouette_score": 0.5220930675395384,
+        "davies_bouldin_score": 0.5896327898362588,
+        "n_clusters": 2,
+        "algorithm": "gmm_tied_2_k-means++"
+      },
+      "quality": "\ud83d\udfe1 Good"
+    },
+    "digital_lifestyle": {
+      "dataset": {
+        "name": "Digital Lifestyle Benchmark Dataset",
+        "samples": 3500,
+        "features": 29,
+        "data_type": "Digital behavior and mental health data"
+      },
+      "best_performance": {
+        "name": "hierarchical_hierarchical_average",
+        "silhouette_score": 0.4508343671483584,
+        "davies_bouldin_score": 0.9458819038596881,
+        "n_clusters": 2,
+        "algorithm": "Hierarchical",
+        "data_type": "original_features"
+      },
+      "quality": "\ud83d\udfe0 Moderate"
+    },
+    "comparison": {
+      "silhouette_difference": -0.07125870039118004,
+      "davies_bouldin_difference": 0.3562491140234293,
+      "better_performer": "Digital Lifestyle"
+    }
+  },
+  "summary": {
+    "studentlife_silhouette": 0.5220930675395384,
+    "digital_lifestyle_silhouette": 0.4508343671483584,
+    "performance_difference": -0.07125870039118004,
+    "better_performer": "Digital Lifestyle"
+  }
+}

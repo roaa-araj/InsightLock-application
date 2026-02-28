@@ -1,0 +1,12 @@
+{
+    "model": "KMeans",
+    "silhouette": 0.2640405125433956,
+    "davies_bouldin": 1.3728300121280228,
+    "calinski_harabasz": 668.9836765248142,
+    "n_clusters": 3,
+    "cluster_sizes": {
+        "1": 1011,
+        "0": 1114,
+        "2": 162
+    }
+}

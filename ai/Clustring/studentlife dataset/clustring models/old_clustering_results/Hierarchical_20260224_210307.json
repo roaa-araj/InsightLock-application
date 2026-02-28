@@ -1,0 +1,12 @@
+{
+    "model": "Hierarchical",
+    "silhouette": 0.22102547279994392,
+    "davies_bouldin": 1.4474611048605694,
+    "calinski_harabasz": 528.8043810583439,
+    "n_clusters": 3,
+    "cluster_sizes": {
+        "1": 719,
+        "0": 1390,
+        "2": 178
+    }
+}

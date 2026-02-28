@@ -1,0 +1,12 @@
+{
+    "model": "GaussianMixture",
+    "silhouette": 0.1986039285486176,
+    "davies_bouldin": 2.414438300851423,
+    "calinski_harabasz": 541.5729422646185,
+    "n_clusters": 3,
+    "cluster_sizes": {
+        "1": 1025,
+        "0": 727,
+        "2": 535
+    }
+}

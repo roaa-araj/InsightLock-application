@@ -1,0 +1,483 @@
+{
+    "timestamp": "20260214_095438",
+    "best_config": {
+        "name": "Enhanced Standard",
+        "scaling": "robust",
+        "scaling_method": "adaptive",
+        "outlier_removal": true,
+        "outlier_threshold": 0.08,
+        "feature_selection": true,
+        "n_features": 25,
+        "feature_engineering": true,
+        "create_density_features": true,
+        "power_transform": false,
+        "imputation": "median",
+        "use_pca": false,
+        "final_standardization": true
+    },
+    "best_score": 0.5220930675395384,
+    "model_results": {
+        "kmeans_k-means++_20_lloyd": {
+            "silhouette": 0.4626790776533865,
+            "davies_bouldin": 0.8857143183925105,
+            "calinski_harabasz": 364.18220526649753,
+            "n_clusters": 2
+        },
+        "kmeans_k-means++_20_elkan": {
+            "silhouette": 0.4626790776533865,
+            "davies_bouldin": 0.8857143183925105,
+            "calinski_harabasz": 364.18220526649753,
+            "n_clusters": 2
+        },
+        "kmeans_k-means++_50_lloyd": {
+            "silhouette": 0.4626790776533865,
+            "davies_bouldin": 0.8857143183925105,
+            "calinski_harabasz": 364.18220526649753,
+            "n_clusters": 2
+        },
+        "kmeans_k-means++_50_elkan": {
+            "silhouette": 0.4626790776533865,
+            "davies_bouldin": 0.8857143183925105,
+            "calinski_harabasz": 364.18220526649753,
+            "n_clusters": 2
+        },
+        "kmeans_random_20_lloyd": {
+            "silhouette": 0.4626790776533865,
+            "davies_bouldin": 0.8857143183925105,
+            "calinski_harabasz": 364.18220526649753,
+            "n_clusters": 2
+        },
+        "kmeans_random_20_elkan": {
+            "silhouette": 0.4626790776533865,
+            "davies_bouldin": 0.8857143183925105,
+            "calinski_harabasz": 364.18220526649753,
+            "n_clusters": 2
+        },
+        "kmeans_random_50_lloyd": {
+            "silhouette": 0.4626790776533865,
+            "davies_bouldin": 0.8857143183925105,
+            "calinski_harabasz": 364.18220526649753,
+            "n_clusters": 2
+        },
+        "kmeans_random_50_elkan": {
+            "silhouette": 0.4626790776533865,
+            "davies_bouldin": 0.8857143183925105,
+            "calinski_harabasz": 364.18220526649753,
+            "n_clusters": 2
+        },
+        "hierarchical_ward": {
+            "silhouette": 0.4695977068501611,
+            "davies_bouldin": 0.8582099360011913,
+            "calinski_harabasz": 357.76423304704576,
+            "n_clusters": 2
+        },
+        "hierarchical_complete": {
+            "silhouette": 0.46872437392407823,
+            "davies_bouldin": 0.8192611745378069,
+            "calinski_harabasz": 322.7450512035739,
+            "n_clusters": 2
+        },
+        "hierarchical_average": {
+            "silhouette": 0.4749455185040873,
+            "davies_bouldin": 0.8387340673562557,
+            "calinski_harabasz": 356.95926775262416,
+            "n_clusters": 2
+        },
+        "hierarchical_single": {
+            "silhouette": 0.324366991071539,
+            "davies_bouldin": 0.5223591412087285,
+            "calinski_harabasz": 2.911994280977711,
+            "n_clusters": 2
+        },
+        "spectral_clustering": {
+            "silhouette": 0.492556720341349,
+            "davies_bouldin": 0.7810993062821339,
+            "calinski_harabasz": 353.74782228324483,
+            "n_clusters": 2
+        },
+        "gmm_full_2_kmeans": {
+            "silhouette": 0.4607113043707042,
+            "davies_bouldin": 0.8918937211539546,
+            "calinski_harabasz": 363.6844116322508,
+            "n_clusters": 2
+        },
+        "gmm_full_2_k-means++": {
+            "silhouette": 0.4065471488147331,
+            "davies_bouldin": 1.3255733384311719,
+            "calinski_harabasz": 253.9285267419724,
+            "n_clusters": 2
+        },
+        "gmm_full_3_kmeans": {
+            "silhouette": 0.1439188248565095,
+            "davies_bouldin": 1.7096537972755783,
+            "calinski_harabasz": 195.3137079119236,
+            "n_clusters": 3
+        },
+        "gmm_full_3_k-means++": {
+            "silhouette": 0.10354063577313358,
+            "davies_bouldin": 4.06862678099984,
+            "calinski_harabasz": 137.83031417689577,
+            "n_clusters": 3
+        },
+        "gmm_full_4_kmeans": {
+            "silhouette": 0.12293275451684901,
+            "davies_bouldin": 3.281886665262196,
+            "calinski_harabasz": 137.57798606882807,
+            "n_clusters": 4
+        },
+        "gmm_full_4_k-means++": {
+            "silhouette": 0.10252690190978624,
+            "davies_bouldin": 1.7673308363975537,
+            "calinski_harabasz": 204.99732383314839,
+            "n_clusters": 4
+        },
+        "gmm_full_5_kmeans": {
+            "silhouette": 0.09379234837516333,
+            "davies_bouldin": 1.7402893413538596,
+            "calinski_harabasz": 165.14154405543292,
+            "n_clusters": 5
+        },
+        "gmm_full_5_k-means++": {
+            "silhouette": 0.09379234837516333,
+            "davies_bouldin": 1.7402893413538596,
+            "calinski_harabasz": 165.14154405543297,
+            "n_clusters": 5
+        },
+        "gmm_full_6_kmeans": {
+            "silhouette": 0.08861259222531094,
+            "davies_bouldin": 1.9924909490370588,
+            "calinski_harabasz": 162.84189808453536,
+            "n_clusters": 6
+        },
+        "gmm_full_6_k-means++": {
+            "silhouette": 0.09456260501657163,
+            "davies_bouldin": 1.8211378732110717,
+            "calinski_harabasz": 163.3734548742482,
+            "n_clusters": 6
+        },
+        "gmm_full_7_kmeans": {
+            "silhouette": 0.10437057590324376,
+            "davies_bouldin": 1.7271996743886133,
+            "calinski_harabasz": 175.33475466664234,
+            "n_clusters": 7
+        },
+        "gmm_full_7_k-means++": {
+            "silhouette": 0.07964627851561543,
+            "davies_bouldin": 1.935832351554208,
+            "calinski_harabasz": 145.11616546875183,
+            "n_clusters": 7
+        },
+        "gmm_full_8_kmeans": {
+            "silhouette": 0.07842669719037891,
+            "davies_bouldin": 1.9536523978804219,
+            "calinski_harabasz": 152.81809612601046,
+            "n_clusters": 8
+        },
+        "gmm_full_8_k-means++": {
+            "silhouette": 0.09600374093158336,
+            "davies_bouldin": 1.921048066009985,
+            "calinski_harabasz": 142.34150984197353,
+            "n_clusters": 8
+        },
+        "gmm_full_9_kmeans": {
+            "silhouette": 0.06409121386920691,
+            "davies_bouldin": 2.1092084802797455,
+            "calinski_harabasz": 138.53978413552912,
+            "n_clusters": 9
+        },
+        "gmm_full_9_k-means++": {
+            "silhouette": 0.07070478777198476,
+            "davies_bouldin": 1.7588779361607672,
+            "calinski_harabasz": 112.9918723541757,
+            "n_clusters": 9
+        },
+        "gmm_diag_2_kmeans": {
+            "silhouette": 0.2824215264518169,
+            "davies_bouldin": 1.531823366981699,
+            "calinski_harabasz": 277.32825441592973,
+            "n_clusters": 2
+        },
+        "gmm_diag_2_k-means++": {
+            "silhouette": 0.30881355524450876,
+            "davies_bouldin": 1.5318547285913562,
+            "calinski_harabasz": 265.3807092143187,
+            "n_clusters": 2
+        },
+        "gmm_diag_3_kmeans": {
+            "silhouette": 0.25330224290890535,
+            "davies_bouldin": 1.3452459663567022,
+            "calinski_harabasz": 349.59116668165,
+            "n_clusters": 3
+        },
+        "gmm_diag_3_k-means++": {
+            "silhouette": 0.22316066058418663,
+            "davies_bouldin": 1.4651650556764662,
+            "calinski_harabasz": 255.93364818326683,
+            "n_clusters": 3
+        },
+        "gmm_diag_4_kmeans": {
+            "silhouette": 0.15448292428596166,
+            "davies_bouldin": 2.1902651314474504,
+            "calinski_harabasz": 244.75642575692376,
+            "n_clusters": 4
+        },
+        "gmm_diag_4_k-means++": {
+            "silhouette": 0.15448292428596166,
+            "davies_bouldin": 2.1902651314474504,
+            "calinski_harabasz": 244.75642575692376,
+            "n_clusters": 4
+        },
+        "gmm_diag_5_kmeans": {
+            "silhouette": 0.10600648848800374,
+            "davies_bouldin": 2.1469022232487323,
+            "calinski_harabasz": 205.94632995683259,
+            "n_clusters": 5
+        },
+        "gmm_diag_5_k-means++": {
+            "silhouette": 0.10600648848800374,
+            "davies_bouldin": 2.1469022232487323,
+            "calinski_harabasz": 205.94632995683259,
+            "n_clusters": 5
+        },
+        "gmm_diag_6_kmeans": {
+            "silhouette": 0.07452887417392214,
+            "davies_bouldin": 2.693470066302029,
+            "calinski_harabasz": 171.04263737760976,
+            "n_clusters": 6
+        },
+        "gmm_diag_6_k-means++": {
+            "silhouette": 0.08035909434537186,
+            "davies_bouldin": 3.0510009139551886,
+            "calinski_harabasz": 158.56311849217192,
+            "n_clusters": 6
+        },
+        "gmm_diag_7_kmeans": {
+            "silhouette": 0.06341176101413977,
+            "davies_bouldin": 2.452308491760476,
+            "calinski_harabasz": 149.25504241396484,
+            "n_clusters": 7
+        },
+        "gmm_diag_7_k-means++": {
+            "silhouette": 0.06341176101413977,
+            "davies_bouldin": 2.452308491760476,
+            "calinski_harabasz": 149.25504241396484,
+            "n_clusters": 7
+        },
+        "gmm_diag_8_kmeans": {
+            "silhouette": 0.047601019150473274,
+            "davies_bouldin": 3.1416280098805887,
+            "calinski_harabasz": 130.75065627595885,
+            "n_clusters": 8
+        },
+        "gmm_diag_8_k-means++": {
+            "silhouette": 0.05495073067401222,
+            "davies_bouldin": 2.7456577312937345,
+            "calinski_harabasz": 136.2255327210659,
+            "n_clusters": 8
+        },
+        "gmm_diag_9_kmeans": {
+            "silhouette": 0.042277409959066446,
+            "davies_bouldin": 3.093916640646472,
+            "calinski_harabasz": 124.50339442465841,
+            "n_clusters": 9
+        },
+        "gmm_diag_9_k-means++": {
+            "silhouette": 0.04266433536352843,
+            "davies_bouldin": 3.105655027866353,
+            "calinski_harabasz": 124.5535298243943,
+            "n_clusters": 9
+        },
+        "gmm_tied_2_kmeans": {
+            "silhouette": 0.5074338929802572,
+            "davies_bouldin": 0.7200079515613971,
+            "calinski_harabasz": 270.2378935448928,
+            "n_clusters": 2
+        },
+        "gmm_tied_2_k-means++": {
+            "silhouette": 0.5220930675395384,
+            "davies_bouldin": 0.5896327898362588,
+            "calinski_harabasz": 162.71935848979743,
+            "n_clusters": 2
+        },
+        "gmm_tied_3_kmeans": {
+            "silhouette": 0.22656445196689715,
+            "davies_bouldin": 1.1465567745947,
+            "calinski_harabasz": 214.47474180313017,
+            "n_clusters": 3
+        },
+        "gmm_tied_3_k-means++": {
+            "silhouette": 0.22172913866331725,
+            "davies_bouldin": 1.2562798403545814,
+            "calinski_harabasz": 269.85705371961444,
+            "n_clusters": 3
+        },
+        "gmm_tied_4_kmeans": {
+            "silhouette": 0.24447142643703623,
+            "davies_bouldin": 1.2327139129977795,
+            "calinski_harabasz": 194.0500259001954,
+            "n_clusters": 4
+        },
+        "gmm_tied_4_k-means++": {
+            "silhouette": 0.21577695255036614,
+            "davies_bouldin": 1.3976723519442686,
+            "calinski_harabasz": 236.37784511316104,
+            "n_clusters": 4
+        },
+        "gmm_tied_5_kmeans": {
+            "silhouette": 0.2086141507492148,
+            "davies_bouldin": 1.2962899583280976,
+            "calinski_harabasz": 196.0833076470108,
+            "n_clusters": 5
+        },
+        "gmm_tied_5_k-means++": {
+            "silhouette": 0.11178881581807686,
+            "davies_bouldin": 1.6656813440122047,
+            "calinski_harabasz": 155.32324440626186,
+            "n_clusters": 5
+        },
+        "gmm_tied_6_kmeans": {
+            "silhouette": 0.24170871027263274,
+            "davies_bouldin": 1.2862604841037015,
+            "calinski_harabasz": 236.86339712661808,
+            "n_clusters": 6
+        },
+        "gmm_tied_6_k-means++": {
+            "silhouette": 0.21240954083349195,
+            "davies_bouldin": 1.3949585483806004,
+            "calinski_harabasz": 248.54845375251531,
+            "n_clusters": 6
+        },
+        "gmm_tied_7_kmeans": {
+            "silhouette": 0.21634355965387883,
+            "davies_bouldin": 1.3321794661495452,
+            "calinski_harabasz": 241.2864305176774,
+            "n_clusters": 7
+        },
+        "gmm_tied_7_k-means++": {
+            "silhouette": 0.21629731737970417,
+            "davies_bouldin": 1.330550918539425,
+            "calinski_harabasz": 241.65226666342008,
+            "n_clusters": 7
+        },
+        "gmm_tied_8_kmeans": {
+            "silhouette": 0.2042680448259686,
+            "davies_bouldin": 1.4628338352896662,
+            "calinski_harabasz": 215.21026275993498,
+            "n_clusters": 8
+        },
+        "gmm_tied_8_k-means++": {
+            "silhouette": 0.21368486397796121,
+            "davies_bouldin": 1.2405573203225966,
+            "calinski_harabasz": 241.71021370043974,
+            "n_clusters": 8
+        },
+        "gmm_tied_9_kmeans": {
+            "silhouette": 0.18810312162625795,
+            "davies_bouldin": 1.4924040723330185,
+            "calinski_harabasz": 206.84163727155962,
+            "n_clusters": 9
+        },
+        "gmm_tied_9_k-means++": {
+            "silhouette": 0.19906009782734252,
+            "davies_bouldin": 1.370268933735098,
+            "calinski_harabasz": 217.24740670119823,
+            "n_clusters": 9
+        },
+        "gmm_spherical_2_kmeans": {
+            "silhouette": 0.23661861077533566,
+            "davies_bouldin": 1.5471501371796192,
+            "calinski_harabasz": 229.91489453022336,
+            "n_clusters": 2
+        },
+        "gmm_spherical_2_k-means++": {
+            "silhouette": 0.23661861077533566,
+            "davies_bouldin": 1.5471501371796192,
+            "calinski_harabasz": 229.91489453022336,
+            "n_clusters": 2
+        },
+        "gmm_spherical_3_kmeans": {
+            "silhouette": 0.24063567074275588,
+            "davies_bouldin": 1.1699042714377412,
+            "calinski_harabasz": 342.00832586806285,
+            "n_clusters": 3
+        },
+        "gmm_spherical_3_k-means++": {
+            "silhouette": 0.24063567074275588,
+            "davies_bouldin": 1.1699042714377412,
+            "calinski_harabasz": 342.00832586806285,
+            "n_clusters": 3
+        },
+        "gmm_spherical_4_kmeans": {
+            "silhouette": 0.20888180147652288,
+            "davies_bouldin": 1.2801869344939627,
+            "calinski_harabasz": 338.4026723319346,
+            "n_clusters": 4
+        },
+        "gmm_spherical_4_k-means++": {
+            "silhouette": 0.24938268400757832,
+            "davies_bouldin": 1.0681347787116298,
+            "calinski_harabasz": 323.8926268339624,
+            "n_clusters": 4
+        },
+        "gmm_spherical_5_kmeans": {
+            "silhouette": 0.21375740954376082,
+            "davies_bouldin": 1.1323488395277785,
+            "calinski_harabasz": 317.08198010486416,
+            "n_clusters": 5
+        },
+        "gmm_spherical_5_k-means++": {
+            "silhouette": 0.21375740954376082,
+            "davies_bouldin": 1.1323488395277783,
+            "calinski_harabasz": 317.0819801048641,
+            "n_clusters": 5
+        },
+        "gmm_spherical_6_kmeans": {
+            "silhouette": 0.23727568463938797,
+            "davies_bouldin": 1.0583733624798561,
+            "calinski_harabasz": 313.73300350632513,
+            "n_clusters": 6
+        },
+        "gmm_spherical_6_k-means++": {
+            "silhouette": 0.2375636610954678,
+            "davies_bouldin": 1.0588155134367936,
+            "calinski_harabasz": 313.95883159141835,
+            "n_clusters": 6
+        },
+        "gmm_spherical_7_kmeans": {
+            "silhouette": 0.23280912131188453,
+            "davies_bouldin": 1.1469122953125375,
+            "calinski_harabasz": 300.01143786922313,
+            "n_clusters": 7
+        },
+        "gmm_spherical_7_k-means++": {
+            "silhouette": 0.2325602466600997,
+            "davies_bouldin": 1.1463921279526903,
+            "calinski_harabasz": 299.95354609498327,
+            "n_clusters": 7
+        },
+        "gmm_spherical_8_kmeans": {
+            "silhouette": 0.21197057708546588,
+            "davies_bouldin": 1.0973672568643313,
+            "calinski_harabasz": 272.14267540842127,
+            "n_clusters": 8
+        },
+        "gmm_spherical_8_k-means++": {
+            "silhouette": 0.21475340209571006,
+            "davies_bouldin": 1.0781918619235729,
+            "calinski_harabasz": 275.23126691043706,
+            "n_clusters": 8
+        },
+        "gmm_spherical_9_kmeans": {
+            "silhouette": 0.2103938416386981,
+            "davies_bouldin": 1.107199897031075,
+            "calinski_harabasz": 273.3795317576119,
+            "n_clusters": 9
+        },
+        "gmm_spherical_9_k-means++": {
+            "silhouette": 0.20452804456131843,
+            "davies_bouldin": 1.153172668262838,
+            "calinski_harabasz": 276.33463482585927,
+            "n_clusters": 9
+        }
+    }
+}
